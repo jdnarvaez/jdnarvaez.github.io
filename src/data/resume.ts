@@ -8,6 +8,17 @@ import avatar from '../assets/avatar.png';
 import betaReports from '../assets/beta-reports.png';
 import cernerCardio from '../assets/cerner_cardio.png';
 import flexible1 from '../assets/flexible1.png';
+import forterraDell7220HighContrast from '../assets/forterra-dell-7220-high-contrast.jpg';
+import forterraLegionGoSHighContrast from '../assets/forterra-legion-go-s-high-contrast.jpg';
+import forterraLegionGoSMission from '../assets/forterra-legion-go-s-mission.jpg';
+import forterraLegionGoSPrimmapDark from '../assets/forterra-legion-go-s-primmap-dark.jpg';
+import forterraLegionGoSPrimmapRedlight from '../assets/forterra-legion-go-s-primmap-redlight.jpg';
+import forterraRogAllyXHighContrast from '../assets/forterra-rog-ally-x-high-contrast.jpg';
+import forterraRogAllyXPrimmapRedlight from '../assets/forterra-rog-ally-x-primmap-redlight.jpg';
+import forterraUiHighContrast from '../assets/forterra-ui-high-contrast.jpg';
+import forterraUiMissionCoordinator from '../assets/forterra-ui-mission-coordinator.jpg';
+import forterraUiPrimmapDark from '../assets/forterra-ui-primmap-dark.jpg';
+import forterraUiPrimmapRedlight from '../assets/forterra-ui-primmap-redlight.jpg';
 import hudlLogo from '../assets/hudl.jpg';
 import insightsModule from '../assets/insights_module.png';
 import oracleLogo from '../assets/oracle.jpg';
@@ -63,38 +74,35 @@ export const experience: TimelineEntry[] = [
     organizations: ['c3', 'c3 integrations'],
     highlights: [
       'Designed & developed OASIS OneLink, a modular real-time C2 (Command + Control) Application Platform',
-      'Electron based multi-platform deployment scheme w/ compatibility for ROG ALLY X + Steam Deck',
-      'Bazzite based OS image to turn Steam Decks into dedicated C2 devices',
-      'Ubuntu based OS image to turn tablets and handhelds into dedicated C2 devices',
-      'Gamepad / Keyboard based vehicle teleoperation UI + controls w / HUD',
+      'Electron based multi-platform app deployment scheme inside of an Ubuntu base image w/ compatibility for ROG ALLY X, Legion Go S, and Steam Deck',
+      'Turns consumer off the shelf devices into FPV vehicle controllers',
+      'Gamepad / keyboard optimized app shell and vehicle teleoperation UI + controls w / HUD',
       'Electron based vehicle simulator w/ worlds generated from lidar + map tile data',
-      'Deployed C2 app onto JLTV cab w/ 2012 era CPUs',
-      'Gamepad optimized navigation shell',
-      'Shared Worker Decoding + Replay pipeline for asset telemetry',
-      'Zero-trust device enrollment framework and authentication / authorization system used in offline-first environments',
+      'Deployed onto JLTV cab w/ 2012 era General Dynamics tablets',
+      'Shared Worker decoding + replay pipeline for asset telemetry',
+      'Multi-layer failover strategy between cloud -> hubs -> vehicles',
+      'Identity + access management platform',
+      'Login experience + tenant management',
+      'Post quantum encryption compliant zero-trust device enrollment framework and authentication / authorization system used in offline-first environments',
       'Google Earth Pro style GIS tooling w/ import / export of KML / KMZ + 3D models',
       'UI Library based on extending HeroUI v3',
       'Offline device provisioning workflows and framework',
-      'Identity + Access Management Platform',
       'YOLO based object detection model to run on video feeds in realtime in the browser',
       'Multi-plexed video streams with routing / navigation and object overlays',
       'Multi-window React context / portal framework',
-      '3D tile overlays + navigation',
-      'MGRS overlay layers',
-      'Countour tile overlay layers',
-      'WebGL based lidar map overlay layers',
-      'Login experience + tenant management',
+      'WebGL based lidar, 3D tile overlays, MGRS overlays, Countour overlays',
       'Red-light capable visualization filters',
       'OTel proxy + pipelines for logs / metrics / observability',
       'GitLab CI Pipelines + environment deployment + management',
-      'Frontend / Backend Shared Libraries',
-      'Mesh Radio Network Control Dashboard',
-      'Telegraf output sink',
-      'RF Signal Propagation Simulator',
-      'RF Signal Quality Visualizations',
+      'Frontend / backend shared libraries',
+      'Mesh radio network control dashboard',
+      'Telegraf output sink to power a radio analytics dashboard',
+      'RF signal propagation simulator',
+      'RF signal quality visualizations',
       'Browser based client side reverse geocoder',
     ],
     tags: [
+      'pqc',
       'react',
       'typescript',
       'git',
@@ -120,6 +128,19 @@ export const experience: TimelineEntry[] = [
       'otel',
       'electron',
       'zerotrust',
+    ],
+    images: [
+      forterraLegionGoSMission,
+      forterraDell7220HighContrast,
+      forterraRogAllyXHighContrast,
+      forterraLegionGoSHighContrast,
+      forterraLegionGoSPrimmapDark,
+      forterraRogAllyXPrimmapRedlight,
+      forterraLegionGoSPrimmapRedlight,
+      forterraUiMissionCoordinator,
+      forterraUiHighContrast,
+      forterraUiPrimmapDark,
+      forterraUiPrimmapRedlight,
     ],
   },
   {
@@ -263,12 +284,12 @@ export const experience: TimelineEntry[] = [
     positions: ['Associate Principal Engineer', 'Senior Software Architect'],
     organizations: ['Clinical Imaging'],
     highlights: [
-      'Designed / developed Cerner ImageViewer as a successor to Cerner SkyVue',
+      'Designed / developed Cerner ImageViewer as a successor to Cerner SkyVue (FDA 510(k) cleared)',
       'IHE Compliant web app for viewing / evaluating / manipulating / measuring clinical image datasets',
-      'Developed an image cache / layered strategy to support high FPS rendering in the browser of ultrasound + other clinical images',
+      'Developed an image cache / layered strategy to support high FPS rendering in the browser of ultrasound + other clinical images (since patented)',
       'Multi-monitor React components',
       'Automated testing framework',
-      'Reusable dashboard for aggregating automated test data + regulatory reporting',
+      'Reusable dashboard for aggregating automated test data + reporting for FDA 510(k) submissions',
       'Dashboard for the Presentation + Management of Imaging Archive Data',
       'XZ Decoder in JavaScript',
       'Snappy Framed Decoder in JavaScript',
@@ -347,7 +368,7 @@ export const experience: TimelineEntry[] = [
     ],
     organizations: ['Clinical Imaging'],
     highlights: [
-      'Designed + developed the Cerner SkyVue Imaging Platform',
+      'Designed + developed the Cerner SkyVue Imaging Platform (FDA 510(k) cleared)',
       'Java / C++ based desktop application for diagnostic + distribution imaging',
       'Zero footprint imaging application',
       'Custom SWT UI components',
@@ -390,9 +411,10 @@ export const experience: TimelineEntry[] = [
     title: 'intellectual property',
     logo: patentedLogo,
     highlights: [
-      'Patent on Remote Desktop Visualization / Compression / Delivery to a Browser',
-      'Provisional Patent on Image Caching for High Frame Rates',
-      'Provisional Patent on Modeling of Relationships of 2D/3D Images for Linked Display + Navigation',
+      'US 10,366,135 B2 (granted 2019) | Zero Footprint Application Virtualization: remote desktop visualization / compression / delivery to a browser',
+      'US 12,373,085 B2 (granted 2025) | Linking Graph: modeling relationships of 2D/3D image series for linked display + navigation',
+      'US 12,763,191 B2 (granted 2026) | Multi-layer image caching for high frame rate rendering',
+      'Sole inventor on all three patents',
     ],
   },
   {
