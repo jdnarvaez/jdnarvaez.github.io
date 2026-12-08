@@ -8,6 +8,17 @@ import avatar from '../assets/avatar.png';
 import betaReports from '../assets/beta-reports.png';
 import cernerCardio from '../assets/cerner_cardio.png';
 import flexible1 from '../assets/flexible1.png';
+import forterraDell7220HighContrast from '../assets/forterra-dell-7220-high-contrast.jpg';
+import forterraLegionGoSHighContrast from '../assets/forterra-legion-go-s-high-contrast.jpg';
+import forterraLegionGoSMission from '../assets/forterra-legion-go-s-mission.jpg';
+import forterraLegionGoSPrimmapDark from '../assets/forterra-legion-go-s-primmap-dark.jpg';
+import forterraLegionGoSPrimmapRedlight from '../assets/forterra-legion-go-s-primmap-redlight.jpg';
+import forterraRogAllyXHighContrast from '../assets/forterra-rog-ally-x-high-contrast.jpg';
+import forterraRogAllyXPrimmapRedlight from '../assets/forterra-rog-ally-x-primmap-redlight.jpg';
+import forterraUiHighContrast from '../assets/forterra-ui-high-contrast.jpg';
+import forterraUiMissionCoordinator from '../assets/forterra-ui-mission-coordinator.jpg';
+import forterraUiPrimmapDark from '../assets/forterra-ui-primmap-dark.jpg';
+import forterraUiPrimmapRedlight from '../assets/forterra-ui-primmap-redlight.jpg';
 import hudlLogo from '../assets/hudl.jpg';
 import insightsModule from '../assets/insights_module.png';
 import oracleLogo from '../assets/oracle.jpg';
@@ -120,6 +131,19 @@ export const experience: TimelineEntry[] = [
       'otel',
       'electron',
       'zerotrust',
+    ],
+    images: [
+      forterraLegionGoSMission,
+      forterraDell7220HighContrast,
+      forterraRogAllyXHighContrast,
+      forterraLegionGoSHighContrast,
+      forterraLegionGoSPrimmapDark,
+      forterraRogAllyXPrimmapRedlight,
+      forterraLegionGoSPrimmapRedlight,
+      forterraUiMissionCoordinator,
+      forterraUiHighContrast,
+      forterraUiPrimmapDark,
+      forterraUiPrimmapRedlight,
     ],
   },
   {
