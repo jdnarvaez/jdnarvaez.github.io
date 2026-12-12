@@ -288,12 +288,12 @@ export const experience: TimelineEntry[] = [
     positions: ['Associate Principal Engineer', 'Senior Software Architect'],
     organizations: ['Clinical Imaging'],
     highlights: [
-      'Designed / developed Cerner ImageViewer as a successor to Cerner SkyVue',
+      'Designed / developed Cerner ImageViewer as a successor to Cerner SkyVue (FDA 510(k) cleared)',
       'IHE Compliant web app for viewing / evaluating / manipulating / measuring clinical image datasets',
-      'Developed an image cache / layered strategy to support high FPS rendering in the browser of ultrasound + other clinical images',
+      'Developed an image cache / layered strategy to support high FPS rendering in the browser of ultrasound + other clinical images (since patented)',
       'Multi-monitor React components',
       'Automated testing framework',
-      'Reusable dashboard for aggregating automated test data + regulatory reporting',
+      'Reusable dashboard for aggregating automated test data + reporting for FDA 510(k) submissions',
       'Dashboard for the Presentation + Management of Imaging Archive Data',
       'XZ Decoder in JavaScript',
       'Snappy Framed Decoder in JavaScript',
@@ -372,7 +372,7 @@ export const experience: TimelineEntry[] = [
     ],
     organizations: ['Clinical Imaging'],
     highlights: [
-      'Designed + developed the Cerner SkyVue Imaging Platform',
+      'Designed + developed the Cerner SkyVue Imaging Platform (FDA 510(k) cleared)',
       'Java / C++ based desktop application for diagnostic + distribution imaging',
       'Zero footprint imaging application',
       'Custom SWT UI components',
@@ -415,9 +415,10 @@ export const experience: TimelineEntry[] = [
     title: 'intellectual property',
     logo: patentedLogo,
     highlights: [
-      'Patent on Remote Desktop Visualization / Compression / Delivery to a Browser',
-      'Provisional Patent on Image Caching for High Frame Rates',
-      'Provisional Patent on Modeling of Relationships of 2D/3D Images for Linked Display + Navigation',
+      'US 10,366,135 B2 (granted 2019) | Zero Footprint Application Virtualization: remote desktop visualization / compression / delivery to a browser',
+      'US 12,373,085 B2 (granted 2025) | Linking Graph: modeling relationships of 2D/3D image series for linked display + navigation',
+      'US 12,763,191 B2 (granted 2026) | Multi-layer image caching for high frame rate rendering',
+      'Sole inventor on all three patents',
     ],
   },
   {
