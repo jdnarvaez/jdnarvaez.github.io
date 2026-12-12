@@ -82,6 +82,7 @@ export const experience: TimelineEntry[] = [
       'Deployed C2 app onto JLTV cab w/ 2012 era CPUs',
       'Gamepad optimized navigation shell',
       'Shared Worker Decoding + Replay pipeline for asset telemetry',
+      'Multi-layer failover strategy between cloud -> hubs > vehicles',
       'Zero-trust device enrollment framework and authentication / authorization system used in offline-first environments',
       'Google Earth Pro style GIS tooling w/ import / export of KML / KMZ + 3D models',
       'UI Library based on extending HeroUI v3',
